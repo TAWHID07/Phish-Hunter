@@ -1,0 +1,2 @@
+# No external third-party packages required.
+# Uses Python 3.x built-in standard libraries only.
